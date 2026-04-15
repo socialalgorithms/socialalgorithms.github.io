@@ -29,7 +29,6 @@ from typing import Iterable
 
 OLLAMA_URL = "http://localhost:11434/api/generate"
 
-
 def normalize_answer(text: str) -> str:
     text = text.strip().lower()
     text = re.sub(r"\s+", " ", text)

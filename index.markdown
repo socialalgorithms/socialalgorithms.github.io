@@ -119,7 +119,7 @@ Assignments are Mondays 11:59p ET.
 | Project proposal: | Short write-up | | W 3/25 | 
 | Project check-in: | Meetings with Prof. Ugander | | 4/6-10 |
 | Project presentation: | (in class) | | M 4/20, W 4/22 |
-| Project report: | written | | M 4/29 |
+| Project report: | written | | W 4/29 |
 
 
 ## Accommodations
