@@ -60,8 +60,8 @@ Completing the assignments will require setting up accounts and using APIs that 
 ## Grading and late policies
 * 40% Problem set submissions and symposium participation (10% each)
 * 10% Project proposal
-* 30% Project presentation and report
-* 10% Participation and collegiality
+* 35% Project presentation and report
+* 15% Participation and collegiality
 
 Assignments: your best bet (by far) is to hit all the deadlines. Failing that, the following policy is designed to prioritize completing assignments over not completing them.
 - One single delay of up to 2 days (48 hours), no questions asked, no penalty, but you must still participate in the symposium.
