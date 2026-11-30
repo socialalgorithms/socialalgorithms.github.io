@@ -5,9 +5,8 @@
 layout: default
 title: "Yale S&DS 3350/5350: Social Algorithms"
 ---
-<!--
-## NOTE: Sylalbus in progress -- will be removed when syllabus is finalized.
--->
+
+## NOTE (November 30, 2026): This page primarly still reflects the syllabus for the Spring 2026 course. The 2027 syllabus in progress, and will include substantial changes, in keeping with the changing nature of data science in the age of AI. This note will be removed when the syllabus is finalized.
 
 
 ## Course Description
@@ -22,12 +21,12 @@ TF: Zhongren Chen (zhongren.chen@)
 ## Schedule
 
 **Class**
-MW 9a-10:15a, KT 205
+MW 9a-10:15a, room TBD
 
 **Office Hours**
-Johan: W 10:30-11:30 KT 1335
+Johan: TBD
 
-Zhongren: M 1:00-3:00 Location KT 1101
+Zhongren: TBD
 
 <!--
 * Greg: Tues 11:30a -- 1:30p (starting October 4) @ Encina W 101
@@ -37,7 +36,7 @@ Zhongren: M 1:00-3:00 Location KT 1101
 -->
 
 ## Important Links
-- [Canvas](https://yale.instructure.com/courses/116525) 
+- Canvas TBD <!-- (https://yale.instructure.com/courses/116525) -->
 - Github TBD
 
 <!--
@@ -46,43 +45,44 @@ Zhongren: M 1:00-3:00 Location KT 1101
 -->
 
 ## Course structure and evaluation
-The class is organized around two lectures per week. Generally speaking, the first lecture of each week will on the technology, with the second lecture of the week being focused on impacts and evaluations. Lectures are designed to be discussion-driven, especially when we debate conclusions from the impacts and evaluations literature.
+The class is organized around two meetings per week. Generally speaking, one meeting will be a lecture on the technology, with the second meeting being focused on impacts and evaluations, substituted with "symposia" around assignment submissions. Lectures are designed to be discussion-driven, especially when we debate conclusions from the impacts and evaluations literature.
 
-There are three problem sets and a project. See the weekly schedule below for a timeline. There are no quizzes, midterms, or exams. All submissions are due on Canvas by the start of lecture on the described days. Attendance is expected but not strictly mandatory. Please contact me if you expect to miss more than an occasional lecture.
+There are four assignments and a project. All assignments will contain components that are highly open-ended. Each assignment will have a submission deadline and be paired with an in-class "symposium", where students will discuss their solutions in small groups and share their approaches. See the weekly schedule below for a timeline. There are no quizzes, midterms, or exams. All submissions are due on Canvas by the start of lecture on the described days.
 
-Homework assignments are to be done in groups of 1-3, and the final project in groups of 2-5. All group members should be involved in completing each part of the homework assignments (i.e., think pair programming as opposed to divide-and-conquer). Projects are fine to divide-and-conquer.
+Attendance is mandatory, for all class meetings (lectures and symposia). A system for recording attendence will be presented on the first day of class. Do not enroll in the class if you expect to miss more than the occasional lecture.
+
+Assignments are to be submitted individually but with a highly permissive collaboration policy. But each student must submit their own assignment submissions. Final projects are to be completed in groups of 2-5 (Note! Solo projects are not allowed!).
 
 There is an ungraded “Problem Set 0” for self-evaluation, available on the course homepage. It is intended to make sure you feel comfortable coding at the level that will be assumed as prerequisite. It is very strongly encouraged (if only to clean up the coding environment on your machine). No submissions of PS0 will be accepted.
 
 Completing the assignments will require setting up accounts and using APIs that aren't always free, or where paid versions are far superior to free versions. I constantly keep an eye out for free alternatives, but also want you to train with the best tools of today. Therefore I ask students be prepared to spend approximately $30-50 as part of this class. If this would be a hardship then please reach out to me. There are no required textbooks or other course materials. 
 
 ## Grading and late policies
-* 45% Problem Sets (15% each)
+* 40% Problem set submissions and symposium participation (10% each)
 * 10% Project proposal
-* 40% Project presentation and report
-* 5% Participation and collegiality
+* 30% Project presentation and report
+* 10% Participation and collegiality
 
-Problem sets and project proposal: your best bet is to hit all the deadlines. Failing that, the following policy is designed to prioritize completing problem sets over not completing them, submitting problem sets over not submitting them.  
-- One single delay of up to 2 days (48 hours), no questions asked. 
-- After that: 5 points deducted per day (per 24h, including weekends), up to 6 days. Limited CA availability. 
-- After that: no CA support will be provided and max grade is a 70. Must be submitted by 11:59p on the final day of semester (after that, grade is 0), and no guarantees on grading turn-around time.
+Assignments: your best bet (by far) is to hit all the deadlines. Failing that, the following policy is designed to prioritize completing assignments over not completing them.
+- One single delay of up to 2 days (48 hours), no questions asked, no penalty, but you must still participate in the symposium.
+- After that: no CA support will be provided and the max grade is a 70. All assignments must be submitted by 11:59p on the final day of the semester (after that, all grades are 0). No guarantees on grading turn-around time.
 
-Project: No extensions on the project. If you need an extension, please contact me to discuss my policy for taking an incomplete for the course.
+Project: No extensions on the project. If you need an extension, please contact me to discuss my policy for taking an incomplete for the course (a process which requires my approval).
 
 In the event of a family or medical emergency, I am fundamentally a reasonable person. Please contact me as soon as possible.
 
 ## Academic integrity 
 
-Academic integrity is a core institutional value at Yale. It means, among other things, truth in presentation, diligence and precision in citing works and ideas we have used, and acknowledging our collaborations with others. 
+Academic integrity is a core institutional value at Yale. It means, among other things, truth in presentation, diligence and precision in citing works and ideas we have used, and acknowledging our collaborations with others.
 
 Collaboration in this course is strongly encouraged, but all collaboration must be acknowledged. Failure to disclose collaboration (including allowing someone else to represent your work as their own) will be considered a violation of academic integrity and will be reported to Yale College for arbitration.
 
 ## AI Policy
 
-I encourage you to use and sharpen your use of AI tools as part of this course. For each problem set and for the project, I will ask you to document how you used AI, what was useful and what wasn't, so we can all learn together about best practices. Mindless use of AI (i.e., submitting work that is nonsensical or wrong in ways where you can't explain what you did) will be graded harshly. Undocumented use of AI will be considered a violation of academic integrity. 
+I encourage you to use and sharpen your use of AI tools as part of this course. For each assignment and for the project, I will ask you to document how you used AI, what was useful and what wasn't, so we can all learn together about best practices. Mindless use of AI (i.e., submitting work that is nonsensical or wrong in ways where you can't explain what you did) will be graded harshly. Undocumented use of AI will be considered a violation of academic integrity. 
 
 
-## High level course schedule
+## High level course schedule (From 2026; TBD 2027)
 
 | Week | Topic | Assignments |
 | --- | --- | --- |
@@ -108,7 +108,7 @@ Online surveys; digital demography
 Cell phone and mobility data
 -->
 
-Assignment overview: 
+Assignment overview: (From 2026; TBD 2027)
 Assignments are Mondays 11:59p ET.
 
 |   | Topic | Release | Due |

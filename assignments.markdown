@@ -3,6 +3,8 @@ layout: default
 title: "Assignments"
 ---
 
+## NOTE (November 30, 2026): This page primarly still reflects the syllabus for the Spring 2026 course. The 2027 syllabus in progress, and will include substantial changes, in keeping with the changing nature of data science in the age of AI. This note will be removed when the syllabus is finalized.
+
 ## Assignment 0
 Due Date: self-evaluation on your own.
 
